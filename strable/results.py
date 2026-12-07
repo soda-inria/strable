@@ -14,7 +14,8 @@ is better, as ``strable.evaluate`` computes it), ``total_s`` (the fold's run tim
 ``n_rows``, ``time_per_1k_s`` (run time per 1,000 rows, in seconds), ``overlap`` (True when the
 model's pre-training data may include STRABLE tables, marked ∩ on the leaderboard) and ``api``
 (True for a model run on its provider's servers). A pipeline has 324 rows (108 tables x 3 folds), or
-fewer when its model supports one task only (96 for a classification-only model).
+fewer when its model supports one task only (96 for a classification-only model) or when some folds ran
+out of GPU memory (tagged OOM on the leaderboard).
 """
 
 from __future__ import annotations
