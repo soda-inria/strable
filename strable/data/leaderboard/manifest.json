@@ -1,9 +1,9 @@
 {
  "leaderboard": "https://gblayer.github.io/strable-leaderboard/",
- "leaderboard_version": "v0.1.37",
+ "leaderboard_version": "v0.1.38",
  "built": "2026-12-29",
  "repository": "https://github.com/gblayer/strable-leaderboard",
- "commit": "93d905b6e0a545188062f16f5ca95d2926f502d5",
+ "commit": "23f2891909ac7e880879d84fa99af8c3223bc341",
  "file": "site/results_per_fold.parquet",
- "sha256": "85d6e20a72f5ddc48cf6da8da426682e52891a21aae96fde4f7d9b4ada5fc1b8"
+ "sha256": "2dd41e404b32d3255103fb0757bd325b4f085dc802f670fea5531aaf9ca5696f"
 }
